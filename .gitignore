@@ -1,0 +1,32 @@
+# Dependencies & build caches
+node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment secrets (use .env.example templates when cloning)
+.env
+*.env
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Local SQLite runtime files & backups (rebuilt automatically on startup from schema + seed + india_locations_parts)
+database/kisanq.db
+database/india_locations.db
+database/*.db-wal
+database/*.db-shm
+database/*.db-journal
+database/*.tmp.*
+database/backups/
+
+# Local archive bundles
+*.zip
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
